@@ -1,9 +1,10 @@
 src/config/config.ini
-.env
 venv
-.vscode
 __pycache__
 config.ini
 dist/config.ini
 build/*
 log.txt
+*.zip
+config.bat
+node_modules
